@@ -73,8 +73,11 @@ class _InsertPlaceState extends State<InsertPlace> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Theme.of(context).colorScheme.primaryContainer,
       appBar: AppBar(
         title: Text("맛집추가"),
+        backgroundColor: Theme.of(context).colorScheme.onPrimaryContainer,
+        foregroundColor: Theme.of(context).colorScheme.primaryContainer,
       ),
       body: Center(
         child: Column(
@@ -121,23 +124,42 @@ class _InsertPlaceState extends State<InsertPlace> {
                  ),
                ],
              ),
-             TextField(
-              controller: namecontroller,
-              decoration: InputDecoration(
-                labelText: "이름",
-              ),
+             Padding(
+               padding: const EdgeInsets.all(8.0),
+               child: TextField(
+                controller: namecontroller,
+                
+                decoration: InputDecoration(
+                  border: OutlineInputBorder(
+                    borderSide: BorderSide(),
+                  ),
+                  labelText: "이름",
+                ),
+               ),
              ),
-             TextField(
-              controller: phonecontroller,
-              decoration: InputDecoration(
-                labelText: "전화",
-              ),
+             Padding(
+               padding: const EdgeInsets.all(8.0),
+               child: TextField(
+                controller: phonecontroller,
+                decoration: InputDecoration(
+                   border: OutlineInputBorder(
+                    borderSide: BorderSide(),
+                  ),
+                  labelText: "전화",
+                ),
+               ),
              ),
-             TextField(
-              controller: estimatecontroller,
-              decoration: InputDecoration(
-                labelText: "평가",
-              ),
+             Padding(
+               padding: const EdgeInsets.all(8.0),
+               child: TextField(
+                controller: estimatecontroller,
+                decoration: InputDecoration(
+                   border: OutlineInputBorder(
+                    borderSide: BorderSide(),
+                  ),
+                  labelText: "평가",
+                ),
+               ),
              ),
              ElevatedButton(
               onPressed: () {

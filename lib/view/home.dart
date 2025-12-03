@@ -24,8 +24,12 @@ class _HomeState extends State<Home> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Theme.of(context).colorScheme.primary,
       appBar: AppBar(
         title: Text("내가 경험한 맛집 리스트"),
+        backgroundColor: Theme.of(context).colorScheme.onPrimaryContainer,
+        foregroundColor: Theme.of(context).colorScheme.primaryContainer,
+        centerTitle: true,
         actions: [
           IconButton(
             onPressed: () => Get.to(InsertPlace()

@@ -19,7 +19,11 @@ class _LocationPlaceState extends State<LocationPlace> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("위치보기")),
+      appBar: AppBar(title: Text("위치보기"),
+      backgroundColor: Theme.of(context).colorScheme.onPrimaryContainer,
+      foregroundColor:Theme.of(context).colorScheme.primaryContainer,
+      
+      ),
       body: flutterMap(),
     );
   }
